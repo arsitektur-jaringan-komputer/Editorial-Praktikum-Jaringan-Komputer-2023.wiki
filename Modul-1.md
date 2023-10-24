@@ -2,7 +2,7 @@
 
 Berikut ini merupakan pembahasan dari soal praktikum Modul 1.
 
-### Soal 1 - FTP
+1. Soal 1 - FTP
 
     User melakukan berbagai aktivitas dengan menggunakan protokol FTP. Salah satunya adalah mengunggah suatu file.
     
@@ -36,7 +36,7 @@ Berikut ini merupakan pembahasan dari soal praktikum Modul 1.
 
     ![no-1](https://media.discordapp.net/attachments/964890423946543124/1166381565388017664/Picture2.png?ex=654a487b&is=6537d37b&hm=b1290c2d0fa07cbc73b974abd5b8132f34207d1e8ba61301f3035ef984f582aa&=)
 
-### Soal 2 - HTTP
+2. Soal 2 - HTTP
 
     Sebutkan web server yang digunakan pada portal praktikum Jaringan Komputer!
     
@@ -46,7 +46,7 @@ Berikut ini merupakan pembahasan dari soal praktikum Modul 1.
 
     ![soal-2](https://media.discordapp.net/attachments/964890423946543124/1166382029710053496/Picture3.png?ex=654a48ea&is=6537d3ea&hm=24e36d0ebaeedb3cedd373adf2957452a03cdfa518e666706a9254d292c23d30&=)
 
-### Soal 3
+3. Soal 3
 
     - Berapa banyak paket yang tercapture dengan IP source maupun destination address adalah 239.255.255.250 dengan port 3702?
     
@@ -61,7 +61,7 @@ Berikut ini merupakan pembahasan dari soal praktikum Modul 1.
 
     ![soal-3](https://media.discordapp.net/attachments/964890423946543124/1166382814028116028/Picture4.png?ex=654a49a5&is=6537d4a5&hm=6b5f8faae1ed0929085ada1b369d0917ed62d118a50ffea87e0405eb6f19b0c3&=)
 
-### Soal 4 - UDP
+4. Soal 4 - UDP
 
     Berapa nilai checksum yang didapat dari header pada paket nomor 130?
 
@@ -73,7 +73,7 @@ Berikut ini merupakan pembahasan dari soal praktikum Modul 1.
 
     ![](https://media.discordapp.net/attachments/964890423946543124/1166384919916838943/image.png?ex=654a4b9b&is=6537d69b&hm=b0d95bcc5a785a2656ca8370e79415306541209af2959b4cbcdae5f03169510a&=&width=720&height=300)
 
-### Soal 5 - SMTP
+5. Soal 5 - SMTP
 
     - Berapa banyak packet yang berhasil di capture dari file pcap tersebut?
 
@@ -103,7 +103,7 @@ Berikut ini merupakan pembahasan dari soal praktikum Modul 1.
 
     ![soal-5](https://media.discordapp.net/attachments/964890423946543124/1166386950303907920/image.png?ex=654a4d7f&is=6537d87f&hm=945fb43bde238c0f4d40b3d8e34d79a5f51e0022c82ff0226fb5f53167bdecd4&=)
     
-### Soal 6 - TCP
+6. Soal 6 - TCP
 
     Seorang anak bernama Udin Berteman dengan Slamet yang merupakan seorang penggemar film detektif. sebagai Teman yang baik, Ia selalu mengajak slamet untuk bermain valorant bersama. suatu malam, Terjadi sebuah hal yang tak terduga. ketika Udin mereka membuka game tersebut, laptop udin menunjukkan sebuah field text dan Sebuah kode Invalid bertuliskan "server SOURCE ADDRESS 7812 is invalid". ketika ditelusuri di google, hasil pencarian hanya menampilkan a1 e5 u21. jiwa detektif slamet pun bergejolak. bantulah udin dan slamet untuk menemukan solusi kode error tersebut.
 
@@ -118,7 +118,7 @@ Berikut ini merupakan pembahasan dari soal praktikum Modul 1.
     - Solusi: Gunakan Huruf Kapital pada soal kasus, akan menghasilkan S-U-B-S-T-I-T-U-S-I  dan SOURCE ADDRESS. Substitusi cipher dengan kode A=1, B=2,... Z-26, kemudian filter packet no. 7812, dan didapatkan source address 104.18.14.101 = 10,4,18,14,10,1 = JDRNJA.
 
 
-### Soal 7 - TCP
+7. Soal 7 - TCP
 
     Berapa jumlah packet yang menuju IP 184.87.193.88?
 
@@ -130,19 +130,19 @@ Berikut ini merupakan pembahasan dari soal praktikum Modul 1.
 
     ![soal-7](https://media.discordapp.net/attachments/964890423946543124/1166387849394929694/image.png?ex=654a4e55&is=6537d955&hm=8d4a35a1966bb5f93f26013610198e65c71ccf6527677963943d6815f17541ab&=&width=720&height=69)
 
-### Soal 8
+8. Soal 8
 
     Berikan kueri filter sehingga wireshark hanya mengambil semua protokol paket yang menuju port 80! (Jika terdapat lebih dari 1 port, maka urutkan sesuai dengan abjad)
 
     Answer: tcp.dstport == 80 || udp.dstport == 80 
 
-### Soal 9
+9. Soal 9
 
     Berikan kueri filter sehingga wireshark hanya mengambil paket yang berasal dari alamat 10.51.40.1 tetapi tidak menuju ke alamat 10.39.55.34!
 
     Answer: ip.src == 10.51.40.1 && ip.dest != 10.39.55.34
 
-### Soal 10 - Telnet
+10. Soal 10 - Telnet
     
     Sebutkan kredensial yang benar ketika user mencoba login menggunakan Telnet
 
